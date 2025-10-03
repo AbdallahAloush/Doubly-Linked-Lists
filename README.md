@@ -93,4 +93,4 @@ List isPalindrome = 1
 
 ---
 
-> README.md is generated using chatGPT
+> README.md is generated using ChatGPT
